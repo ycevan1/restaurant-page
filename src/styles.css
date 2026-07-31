@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    background-color: #22333b;
+}
+
+header {
+    width: 100%;
+    padding: 24px;
+    background-color: #0a0908;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 36px;
+}
+
+button {
+    background: none;
+    border: none;
+    font-size: 18px;
+    color: #eae0d5;
+    cursor: pointer;
+}
+
+button:hover {
+    scale: 1.1;
+    color: #c6ac8f;
+    transition-duration: 0.25s;
+}
+
+button:active {
+    scale: 1;
+    color: #5e503f;
+}
+
+button.page-active {
+    color: #5e503f;
+    border-bottom: 1px solid #5e503f;
+}
+
+#title-container {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url('../ramen-noodles.jpg');
+    height: 420px;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h1 {
+    position: relative;
+    color: #d8bc6e;
+    font-size: 64px;
+    font-weight: bold;
+}
+
+#about-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 48px;
+}
+
+h2 {
+    color: #c6ac8f;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+p {
+    color: #c6ac8f;
+    font-size: 18px;
+    text-align: center;
+    line-height: 1.5;
+    width: 420px;
+}
